@@ -14,6 +14,10 @@ FROM mcr.microsoft.com/devcontainers/javascript-node:24  # pre-built image for d
 # Set the working directory inside the container
 WORKDIR /app
 
+# install AI vibe coding CLI: Antigravity CLI (Gemini)
+## agy to 
+RUN curl -fsSL https://antigravity.google/cli/install.sh | bash
+
 # Copy package files first to leverage Docker cache
 COPY package.json package-lock.json  ./
 

@@ -1,9 +1,9 @@
 {
-  "name": "example_app",
+  "name": "EXAMPLE_APP",
   "private": true,
   "version": "0.0.1",
   "type": "module",
-  "description": "example_app",
+  "description": "EXAMPLE_APP",
   "main": "main.js",
   "scripts": {
     "dev": "vite",
