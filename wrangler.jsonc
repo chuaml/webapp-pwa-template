@@ -2,13 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "EXAMPLE_APP",
   "pages_build_output_dir": "./dist",
-  "assets": {    // for Cloudflare "Workers" type, not for Cloudflare "Pages"
-    "directory": "./dist"
-  },
-  "compatibility_date": "2026-06-19",   // optional, set to today date
-  "vars": {
-    "NODE_VERSION": "24.13"  // tested, no effect to cloudflare build env; cloudflare still use deprecated [ npm@10.9.2, nodejs@22.16.0 ]
-  },
+  "compatibility_date": "2026-06-20",   // optional, set to today date
   "observability": {
     "enabled": true
   }

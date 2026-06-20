@@ -1,6 +1,9 @@
 # EXAMPLE_APP
 
 <!-- description... -->
+<!-- description... -->
+
+
 todo on new project:
 * find and replace all placeholder name `EXAMPLE_APP`
     * on top, in `README.md`
@@ -11,17 +14,23 @@ todo on new project:
 
 ## Note
 
-To be deployed to Cloudflare Worker --Worker and NOT Cloudflare Pages--
+To be deployed to Cloudflare "Pages" --Worker and NOT the Cloudflare Worker--
 * do NOT deploy to GitHub Pages, which is problematic on resource path issues (absolute path `/**`) due to GitHub using sub-page path as project root
 
 
-## Cloudflare worker
+## Deployment | Cloudflare Pages
 
-To test it locally:
-
+To test (Cloudflare Pages) locally:
 ```bash
 npx wrangler pages dev
 ```
+
+To deploy to Cloudflare Pages (Cloudflare "Pages", NOT "Workers"):
+```bash
+export CLOUDFLARE_API_TOKEN="API_TOKEN"  ## login via token (if from dev-container)
+npm run build && npx wrangler pages deploy dist/
+```
+Note: create API_TOKEN from Cloudflare account | ( Manage account -> Account API tokens )
 
 
 
@@ -42,6 +51,3 @@ AI vibe coding, use free Google Anti-gravity
 agy
 ```
 note: Gemini CLI `gemini` is deprecated since 2026-06-19
-
-
-
