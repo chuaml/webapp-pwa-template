@@ -8,7 +8,9 @@
 
 # this is for production, lack basic tools, not suitable for development-only purpose
 # FROM node:24.13-alpine  
-FROM mcr.microsoft.com/devcontainers/javascript-node:24  # pre-built image for dev-only purpose
+
+# pre-built image for dev-only purpose
+FROM mcr.microsoft.com/devcontainers/javascript-node:24  
 
 
 # Set the working directory inside the container
